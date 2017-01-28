@@ -21,4 +21,6 @@ All files were stored in one directory, with a name of the form ScanNNNX.jpeg, w
 
 # The preprocessing
 
-I initially implemented a classifier on the raw data, then I have tried normalising the images to remove some of the biasing that existing in the images. The normalising includes cropping to centre, then scale to 100 by 100
+I initially implemented a classifier on the raw data, then I have tried normalising the images to remove some of the biasing that existing in the images. The normalising includes cropping to centre, then scale to 100 by 100.
+
+I have cleaned up the edge detection, no longer looking for threshold blackish single pixel, not looks at a threshold mean for row and column in the image, this has improved rejection of scanner noise.
